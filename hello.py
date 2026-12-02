@@ -1,1 +1,1 @@
-print("Hello, Git")
+print("My GitHub Assignment Completed")
